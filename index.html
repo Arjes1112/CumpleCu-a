@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz Cumpleaños 🎉</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FUENTE BONITA -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(120deg, #1d2671, #c33764);
+            color: white;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        .contenedor {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 60px;
+            margin-bottom: 10px;
+            animation: aparecer 2s ease;
+        }
+
+        h2 {
+            font-weight: 300;
+            margin-bottom: 30px;
+            animation: aparecer 3s ease;
+        }
+
+        .foto {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #fff;
+            box-shadow: 0 0 20px rgba(255,255,255,0.5);
+            animation: flotar 4s ease-in-out infinite;
+        }
+
+        .mensaje {
+            margin-top: 30px;
+            font-size: 18px;
+            line-height: 1.8;
+            background: rgba(255,255,255,0.15);
+            padding: 25px;
+            border-radius: 20px;
+            animation: aparecer 4s ease;
+        }
+
+        .galeria {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .galeria img {
+            width: 180px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.4);
+            animation: zoom 5s infinite;
+        }
+
+        audio {
+            margin-top: 40px;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        /* ANIMACIONES */
+        @keyframes flotar {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0); }
+        }
+
+        @keyframes aparecer {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes zoom {
+            0%,100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h1>¡Feliz Cumpleaños!</h1>
+    <h2>Queridos Diego y Anthony 🎂</h2>
+
+    <!-- FOTO PRINCIPAL -->
+    <img src="foto.jpeg" alt="Foto del cumpleañero" class="foto">
+
+    <!-- MENSAJE -->
+    <div class="mensaje">
+        Hoy celebramos su vida, su alegría y las grandes persona que son.  
+        Que este nuevo año esté lleno de salud, éxitos, risas y momentos inolvidables.  
+        Gracias por ser unas maravillosas y excelentes personas.  
+        ¡Disfruten su día al máximo! 🎉🥳
+    </div>
+
+    <!-- GALERÍA DE IMÁGENES ANIMADAS -->
+    <div class="galeria">
+        <img src="rem.gif" alt="Animación 1">
+        <img src="OnePiece.gif" alt="Animación 2">
+        <img src="GoW.gif" alt="Animación 3">
+    </div>
+
+    <!-- MÚSICA -->
+    <!--<audio autoplay loop>
+        <source src="musica/cumpleanos.mp3" type="audio/mpeg">
+    </audio>
+    -->
+
+    <footer>
+        Disculpen lo poquito que pude recrear, pero está hecho con mucho cariño, tiempo y dedicacion. ❤️
+    </footer>
+
+</div>
+
+</body>
+</html>
